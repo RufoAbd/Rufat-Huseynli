@@ -6,11 +6,6 @@
     <link rel="icon" type="image/png" href="data-analysis-flow-analysis.png" >
     <title>Rüfət Hüseynli</title>
     <style>
-        /* 
-        ═══════════════════════════════════════════════════
-        ƏSAS QAYDALAR
-        ═══════════════════════════════════════════════════
-        */
         * {
             margin: 0;
             padding: 0;
@@ -26,12 +21,6 @@
             min-height: 100vh;
             padding: 20px;
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        KART
-        ═══════════════════════════════════════════════════
-        */
         .card {
             background-color: #363636;
             width: 100%;
@@ -47,23 +36,11 @@
             transform: translateY(-5px);
             box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7);
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        DÜZÜLÜŞ
-        ═══════════════════════════════════════════════════
-        */
         .card-content {
             display: flex;
             align-items: center;
             gap: 40px;
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        AVATAR BÖLMƏSİ
-        ═══════════════════════════════════════════════════
-        */
         .avatar-section {
             display: flex;
             flex-direction: column;
@@ -82,7 +59,6 @@
             align-items: center;
             justify-content: center;
             overflow: hidden;
-            /* EMOJI üçün font ölçüsü */
             font-size: 100px;
 
         }
@@ -91,8 +67,6 @@
             transform: scale(1.05);
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
         }
-
-        /* ŞƏKİL istifadə etsən */
         .avatar img {
            width: 100%;
            height: 100%;
@@ -102,11 +76,6 @@
           -webkit-backface-visibility: hidden;
           backface-visibility: hidden;
         }
-        /* 
-        ═══════════════════════════════════════════════════
-        SOSIAL İKONLAR - İNDİ EMOJI!
-        ═══════════════════════════════════════════════════
-        */
         .social-icons {
             display: flex;
             gap: 15px;
@@ -121,10 +90,8 @@
             align-items: center;
             justify-content: center;
             text-decoration: none;
-            /* EMOJI ÖLÇÜSÜ */
             font-size: 22px;
             transition: all 0.3s ease;
-            /* Emoji rəngini saxla */
             color: inherit;
         }
 
@@ -133,12 +100,6 @@
             transform: translateY(-3px) scale(1.1);
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        İNFO BÖLMƏSİ
-        ═══════════════════════════════════════════════════
-        */
         .info-section {
             flex: 1;
             position: relative;
@@ -157,12 +118,6 @@
             margin-bottom: 25px;
             text-align: left;
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        DÜYMƏLƏR - İNDİ EMOJI İLƏ!
-        ═══════════════════════════════════════════════════
-        */
         .buttons {
             display: flex;
             gap: 15px;
@@ -188,12 +143,6 @@
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
         }
-
-        /* 
-        ═══════════════════════════════════════════════════
-        RESPONSİVE
-        ═══════════════════════════════════════════════════
-        */
         @media (max-width: 768px) {
             .card {
                 padding: 30px;
@@ -230,49 +179,22 @@
     </style>
 </head>
 <body>
-    <!-- 
-    ═══════════════════════════════════════════════════
-    HTML - İNDİ ÇOX SADƏ!
-    ═══════════════════════════════════════════════════
-    -->
-    
     <div class="card">
         <div class="card-content">
             
-            <!-- SOL TƏRƏF: Avatar və İkonlar -->
             <div class="avatar-section">
-                <!-- Avatar - 3 VARIANT: -->
-                
-                <!-- VARIANT 1: EMOJI (Ən sadə) -->
                 <div class="avatar">
                     <img src="HAND0870.jpg" alt="">
                 </div>
-                
-                <!-- VARIANT 2: ŞƏKİL (Şəklin linkini qoy) -->
-                <!-- <div class="avatar">
-                    <img src="ŞƏKLİN_LİNKİ" alt="Profil">
-                </div> -->
-                
-                <!-- VARIANT 3: BAŞQA EMOJI -->
-                <!-- <div class="avatar">🧑‍💻</div> -->
-                <!-- <div class="avatar">👨‍🎓</div> -->
-                <!-- <div class="avatar">🦄</div> -->
-                
-                <!-- Sosial İkonlar - İNDİ SADƏcƏ EMOJI! -->
                 <div class="social-icons">
-                    <!-- LinkedIn -->
                     <a href="https://www.linkedin.com/in/rufathuseynli/" class="social-icon" title="LinkedIn"><img src="linkedin.svg" alt="" height="22" width="22">
                         
                     </a> 
                 </div>
             </div>
-            
-            <!-- SAĞ TƏRƏF: Məlumat -->
             <div class="info-section">
                 <h1 class="name">Hüseynli Rüfət</h1>
                 <p class="degree">Data Analitik</p>
-                
-                <!-- Düymələr - EMOJI İLƏ! -->
                 <div class="buttons">
                     <a href="mailto:rufethuseynli0@gmail.com" class="btn"><img src="email-svgrepo-com.svg" alt="" width="22px" height="22px">
                          Email
